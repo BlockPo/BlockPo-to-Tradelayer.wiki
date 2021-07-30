@@ -13,9 +13,11 @@ git clone https://github.com/BlockPo/BlockPo-to-Tradelayer.git
 cd BlockPo-to-Tradelayer/
 Then, run:
 
+```bash
 ./autogen.sh
 ./configure
 make
+```
 
 
 ### 2) Configuration
