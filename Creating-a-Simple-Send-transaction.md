@@ -81,7 +81,7 @@ this means we have 0.99980500 LTCs to use. On this transaction (in testnet) we a
 
 ### 4) Sending Tokens
 
- To send 1 token from our address to another. We use the omni_send command:
+ To send 1 token from our address to another. We use the tl_send command:
 
 ```
 ./litecoin-cli tl_send "n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9" "mmyWM7ayXngP2xGKd7ei6U4RaVwSQwC9GY" 1
