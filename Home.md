@@ -19,7 +19,7 @@ TradeLayer is a fast, portable program that is based off the Litecoin Core codeb
 - [TradeLayer JSON-RPC API documentation](../tree/master/src/tradelayer/doc/rpc-api.md)
 
 ### Use Cases:
-
+- [Get Started](Get-Started)
 - [Creating a New Token](Creating-a-New-Token)
 - [Creating a Simple Send transaction](Creating-a-Simple-Send-transaction)
 
