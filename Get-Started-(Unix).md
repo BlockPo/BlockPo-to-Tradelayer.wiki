@@ -3,14 +3,18 @@
 You will need appropriate libraries to run TradeLayer on Unix, please see [doc/build-unix.md](../tree/master/doc/build-unix.md).
 You will need to install git & pkg-config:
 
+```bash
 sudo apt-get install git 
-
 sudo apt-get install pkg-config
+```
 
 Clone the TradeLayer repository:
 
+```bash
 git clone https://github.com/BlockPo/BlockPo-to-Tradelayer.git
 cd BlockPo-to-Tradelayer/
+```
+
 Then, run:
 
 ```bash
@@ -18,7 +22,6 @@ Then, run:
 ./configure
 make
 ```
-
 
 ### 2) Configuration
 
@@ -28,7 +31,6 @@ The default configuration file defaults to litecoin.conf .
 It's important to utilize the txindex=1 and server=1 options
 
 A sample config shown below:
-
 
 ```
 rpcthreads=64 #adjust based on your system resources/need
@@ -47,12 +49,21 @@ Start TradeLayer using ./litecoind (inside folder BlockPo-to-Tradelayer/src). Th
 
 If a message is returned asking you to reindex, pass the -reindex flag as startup option. The reindexing process can take serveral hours.
 
-After this step completes, check that the installation went smoothly by issuing the following command ./litecoin-cli tl_getinfo which should return some protocol information as well as some additional info related to the client.
+After this step completes, check that the installation went smoothly by issuing the following command:
+
+```bash
+/litecoin-cli tl_getinfo 
+```
+
+which should return some protocol information as well as some additional info related to the client.
 
 ### 4) Using rpc calls:
 
-Finally you can make some calls to server. You can see all available calls using command: ./litecoin-cli help.
+Finally you can make some calls to server. You can see all available calls using command: 
 
+```bash
+./litecoin-cli help.
+```
 
 ### 5) Current feature set:
 
