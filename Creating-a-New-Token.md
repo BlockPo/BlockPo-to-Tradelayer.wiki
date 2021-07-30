@@ -9,7 +9,7 @@ Firt of all, we need LTCs in the issuer's address.
 List unspent outputs for n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9 .
 
 ```
-litecoin-cli "listunspent" 0 999999 '["n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9"]'
+./litecoin-cli "listunspent" 0 999999 '["n3nv6zzjoxebAdeXBuWBYGoCYKXyySg3d9"]'
 ```
 ```
 [
