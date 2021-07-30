@@ -62,7 +62,7 @@ which should return some protocol information as well as some additional info re
 Finally you can make some calls to server. You can see all available calls using command: 
 
 ```bash
-./litecoin-cli help.
+./litecoin-cli help
 ```
 
 ### 5) Current feature set:
