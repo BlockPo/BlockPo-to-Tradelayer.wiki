@@ -26,7 +26,7 @@ TradeLayer is a fast, portable program that is based off the Litecoin Core codeb
 
 ### Testing:
 - [TradeLayer functional tests](../tree/master/test/README.md)
-- [TradeLayer unit tests](.../tree/master/src/test#readme)
+- [TradeLayer unit tests](.../tree/master/src/test/README.md)
 
 ## Frequently Asked Questions:
 
