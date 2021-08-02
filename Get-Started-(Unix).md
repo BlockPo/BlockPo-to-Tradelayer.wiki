@@ -67,7 +67,7 @@ Finally you can make some calls to server. You can see all available calls using
 
 ### 5) Current feature set:
 
--Broadcasting of simple send (tx 0) , and send to owners (tx 3)
+-Broadcasting of simple send 
 
 -Obtaining all balances (including smart property) for an address
 
